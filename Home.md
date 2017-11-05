@@ -87,11 +87,10 @@ previously created using phpmyadmin see <IP> :8181 root/password
 I added another line in cronfile file so now I can do all database backup
 
 ### No 7
+find an Ansible playbook.yml file for starting a fresh install of your VM (without Icinga install)
+change the inventory file accordingly to your Centos VM
+modified the /vars/main.yml file with your AWS credentials
 
-
-
-
-
-here the command to run the ansible script 
+and here the command to run the ansible script against a new Centos VM 
 
 `ansible-playbook playbook.yml -i inventory`
