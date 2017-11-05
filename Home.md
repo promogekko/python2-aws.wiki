@@ -20,7 +20,7 @@ see docker-compose.yml
 
 Now icinga web is on the port 80 and it is able to monitor all docker containers .
 Container Web_application is connected to the port 8080 et phpmyadmin to port 8181. Logs
-files are copied to the same directory as before respectively on /var/log/centos-web and
+files are copied respectively to  /var/log/centos-web and
 /var/log/mysql-db.
 
 CROSSOVER might want a batch script for doing a sort of logrotate, I guess. You have to think of it or leave it
