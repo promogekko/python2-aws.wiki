@@ -11,10 +11,13 @@ see https://www.vultr.com/docs/how-to-install-icinga-2-and-icinga-web-2-on-cento
 install docker on the VM
 see https://docs.docker.com/engine/installation/linux/docker-ce/centos/
 sudo yum epel-release
+
 sudo yum install python-pip
+
 sudo pip install docker-compose
 
-see docker-compose,yml
+see docker-compose.yml
+
 Now icinga web is on the port 80 and it is able to monitor all docker containers .
 Container Web_application is connected to the port 8080 et phpmyadmin to port 8181. Logs
 files are copied to the same directory as before respectively on /var/log/centos-web and
