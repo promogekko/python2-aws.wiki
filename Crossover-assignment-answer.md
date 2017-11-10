@@ -1,5 +1,3 @@
-# Welcome to the python2-aws wiki!
-
 ***
 ## Answers to CROSSOVER assignment 
 Create a Centos 7 VM on a cheap provider such as lunanode https://www.lunanode.com/
