@@ -94,3 +94,10 @@ Modified the /vars/main.yml file with your AWS credentials
 and here the command to run the ansible script against a new Centos VM 
 
 `ansible-playbook playbook.yml -i inventory`
+
+
+***
+https://app.crossover.com/x/marketplace/available-jobs?label=12
+
+
+
